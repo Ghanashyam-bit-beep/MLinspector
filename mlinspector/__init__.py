@@ -1,0 +1,4 @@
+from .main import MLinspector
+
+__all__ = ["ModelScout"]
+__version__ = "0.1.0"

@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "MLinspector"
+version = "0.1.0"
+description = "Cross-checks ML models against a dataset and recommends the best fit, with dataset profiling included."
+authors = ["Ghanashyam"]
+readme = "README.md"
+packages = [{ include = "mlinspector" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.0"
+scikit-learn = "^1.4"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
