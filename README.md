@@ -5,7 +5,7 @@ Cross-checks ML models against a dataset and recommends the best fit, plus a dat
 ## Install
 
 ```bash
-pip install MLinspector
+pip install mlinspector
 ```
 
 ## Usage
