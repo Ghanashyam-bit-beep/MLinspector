@@ -5,7 +5,7 @@ Cross-checks ML models against a dataset and recommends the best fit, plus a dat
 ## Install
 
 ```bash
-pip install mlinspector
+pip install mlinspectorkit
 ```
 
 ## Usage
@@ -16,4 +16,4 @@ from mlinspector import MLinspector
 scout = MLinspector()
 scout.analyze(df, target="my_target_column")
 scout.recommend(df, target="my_target_column")
-```# MLinspector
+```
